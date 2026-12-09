@@ -1,0 +1,26 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Contact - Martin Hoarau--Marty{% endblock %}
+
+{% block body %}
+    <div class="p-4 p-md-5 rounded-4 shadow-sm bg-white text-black mx-auto" style="max-width: 700px;">
+        <h1 class="h2 fw-bold mb-3 text-black">Contact</h1>
+        <p class="text-black mb-4">Tu peux me contacter directement par e-mail ou via le formulaire ci-dessous :</p>
+
+        <form>
+            <div class="mb-3">
+                <label for="nom" class="form-label text-black fw-bold">Nom</label>
+                <input type="text" class="form-control" id="nom" placeholder="Ton nom">
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label text-black fw-bold">Adresse e-mail</label>
+                <input type="email" class="form-control" id="email" placeholder="ton.email@exemple.fr">
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label text-black fw-bold">Message</label>
+                <textarea class="form-control" id="message" rows="4" placeholder="Ton message..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary px-4">Envoyer</button>
+        </form>
+    </div>
+{% endblock %}

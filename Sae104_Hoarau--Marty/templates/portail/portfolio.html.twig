@@ -1,11 +1,39 @@
 {% extends 'base.html.twig' %}
-{% block title %}Mon Portfolio - Martin Hoarau--Marty{% endblock %}
+
+{% block title %}Portfolio - Martin Hoarau--Marty{% endblock %}
+
 {% block body %}
-    <h1>{{ title|default('Mon Portfolio & Compétences') }}</h1>
-    
-    {% if age >= 18 %}
-        <p>tu es majeur</p>
-    {% else %}
-        <p>tu es mineur</p>
-    {% endif %}
+    <div class="p-4 p-md-5 rounded-4 shadow-sm bg-white text-black mb-4">
+        <h1 class="h2 fw-bold mb-3 text-black">Mon Portfolio</h1>
+        <p class="text-black mb-0">
+            Retrouve ici la présentation de mon parcours, mes compétences et mes réalisations.
+        </p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+                <div class="card-body">
+                    <h2 class="h5 card-title fw-bold text-black">Développement Web</h2>
+                    <p class="card-text text-black">HTML5, CSS3, Bootstrap, Twig et bases de PHP / Symfony.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+                <div class="card-body">
+                    <h2 class="h5 card-title fw-bold text-black">Réseaux & Télécoms</h2>
+                    <p class="card-text text-black">Notions réseaux, systèmes et administration de base.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+                <div class="card-body">
+                    <h2 class="h5 card-title fw-bold text-black">Outils</h2>
+                    <p class="card-text text-black">VS Code, Git, terminal et organisation de projet.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 {% endblock %}

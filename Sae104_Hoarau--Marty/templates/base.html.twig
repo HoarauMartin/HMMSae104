@@ -9,10 +9,10 @@
             <style>
                 body,
                 footer {
-                    background-color: #47d5fe !important;
+                    background-color: #1ACDFF !important;
                 }
                 .navbar {
-                    background-color: #1A89FF !important;
+                    background-color: #1A66FF !important;
                 }
             </style>
         {% endblock %}
@@ -25,20 +25,23 @@
     <body class="d-flex flex-column min-vh-100">
         <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
             <div class="container">
-                <a class="navbar-brand fw-bold text-black" href="{{ path('app_portail') }}">Martin Hoarau--Marty</a>
+                <a class="navbar-brand fw-bold text-white" href="{{ path('app_accueil') }}">Martin Hoarau--Marty</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarColor01">
-                    <ul class="navbar-nav ms-auto">
+                    <ul class="navbar-nav me-auto">
                         <li class="nav-item">
-                            <a class="nav-link active text-black" href="{{ path('app_portail') }}">Accueil</a>
+                            <a class="nav-link text-white" href="{{ path('app_accueil') }}">Accueil</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-black" href="{{ path('app_portail') }}#projets">Projets</a>
+                            <a class="nav-link text-white" href="{{ path('app_projets') }}">Projets</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-black" href="{{ path('app_portail') }}#contact">Contact</a>
+                            <a class="nav-link text-white" href="{{ path('app_contact') }}">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="{{ path('app_portfolio') }}">Portfolio</a>
                         </li>
                     </ul>
                 </div>

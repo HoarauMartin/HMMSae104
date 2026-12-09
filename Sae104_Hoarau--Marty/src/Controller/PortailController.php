@@ -8,21 +8,33 @@ use Symfony\Component\Routing\Attribute\Route;
 
 final class PortailController extends AbstractController
 {
-    #[Route('/portail', name: 'app_portail')]
+    #[Route('/portail', name: 'app_portail_redirect')]
+    public function redirectPortail(): Response
+    {
+        return $this->redirectToRoute('app_accueil');
+    }
+    
+    #[Route('/', name: 'app_accueil')]
     public function index(): Response
     {
-        return $this->render('portail/index.html.twig', [
-            'controller_name' => 'PortailController',
-        ]);
+        return $this->render('portail/index.html.twig');
     }
-    #[Route('/', name: 'app_cv')]
-    public function cv(): Response
+
+    #[Route('/projets', name: 'app_projets')]
+    public function projets(): Response
     {
-        return $this->render('portail/portfolio.html.twig', [
-            'title' => 'Mon CV',
-            'age' => 18,
-        ]);
+        return $this->render('portail/projets.html.twig');
     }
 
+    #[Route('/contact', name: 'app_contact')]
+    public function contact(): Response
+    {
+        return $this->render('portail/contact.html.twig');
+    }
 
+    #[Route('/portfolio', name: 'app_portfolio')]
+    public function portfolio(): Response
+    {
+        return $this->render('portail/portfolio.html.twig');
+    }
 }

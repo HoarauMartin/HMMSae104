@@ -1,0 +1,39 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Projets - Martin Hoarau--Marty{% endblock %}
+
+{% block body %}
+    <div class="mb-4">
+        <h1 class="h2 fw-bold text-black">Mes projets</h1>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm bg-white text-black">
+                <div class="card-body p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h2 class="h5 card-title fw-bold mb-0 text-black">SAE 1.04 — Site avec HTML & Twig</h2>
+                        <span class="badge bg-info text-black">En cours</span>
+                    </div>
+                    <p class="card-text text-black mt-3">
+                        Développement d'un site multi-pages sous Symfony avec Twig et Bootstrap.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm bg-white text-black">
+                <div class="card-body p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h2 class="h5 card-title fw-bold mb-0 text-black">Projet Réseaux & Systèmes</h2>
+                        <span class="badge bg-light text-black border">Terminé</span>
+                    </div>
+                    <p class="card-text text-black mt-3">
+                        Configuration d'environnement, adressage et mise en place de services.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
