@@ -6,18 +6,20 @@
     {# Section de présentation (Hero) #}
     <div class="p-5 mb-5 rounded-4 shadow-sm text-center bg-white text-black">
         <span class="badge bg-primary rounded-pill mb-3 px-3 py-2">Étudiant en BUT R&T</span>
-        <h1 class="display-5 fw-bold mb-3 text-black">Bonjour, je suis Martin Hoarau--Marty</h1>
+        <h1 class="display-4 fw-bold mb-3 text-black">Bonjour, je suis Martin Hoarau--Marty</h1>
         <p class="lead text-black mx-auto mb-4" style="max-width: 700px;">
             Bienvenue sur mon portfolio réalisé dans le cadre de la SAE 1.04. Découvrez mon parcours, mes compétences techniques et les projets sur lesquels je travaille.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
-            <a href="#projets" class="btn btn-outline-dark btn-lg px-4">Mes réalisations</a>
+            <a href="{{ path('app_projets') }}" class="btn btn-primary btn-lg px-4">Mes réalisations</a>
+            <a href="{{ path('app_portfolio') }}" class="btn btn-outline-dark btn-lg px-4">Mon portfolio</a>
+            <a href="{{ path('app_contact') }}" class="btn btn-outline-dark btn-lg px-4">Me contacter</a>
         </div>
     </div>
 
     {# Section Compétences #}
     <section class="mb-5">
-        <h2 class="h3 fw-bold mb-4 text-white">Mes compétences</h2>
+        <h2 class="h3 fw-bold mb-4 text-black">Mes compétences</h2>
         <div class="row g-4">
             <div class="col-md-4">
                 <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
@@ -47,8 +49,8 @@
     </section>
 
     {# Section Aperçu des Projets #}
-    <section id="projets" class="mb-5">
-        <h2 class="h3 fw-bold mb-4 text-white">Projets récents</h2>
+    <section class="mb-5">
+        <h2 class="h3 fw-bold mb-4 text-black">Projets récents</h2>
         <div class="row g-4">
             <div class="col-md-6">
                 <div class="card h-100 border-0 shadow-sm bg-white text-black">
@@ -58,9 +60,9 @@
                             <span class="badge bg-info text-black">En cours</span>
                         </div>
                         <p class="card-text text-black mt-3">
-                            Conception et développement d'un site web personnel dynamique sous Symfony avec intégration d'un thème Bootstrap Bootswatch.
+                            Conception et développement d'un site web personnel dynamique sous Symfony avec Twig et Bootstrap.
                         </p>
-                        <a href="{{ path('app_portfolio') }}" class="btn btn-sm btn-primary mt-2">En savoir plus</a>
+                        <a href="{{ path('app_projets') }}" class="btn btn-sm btn-primary mt-2 px-3">Voir les projets</a>
                     </div>
                 </div>
             </div>
@@ -73,19 +75,12 @@
                             <span class="badge bg-light text-black border">Terminé</span>
                         </div>
                         <p class="card-text text-black mt-3">
-                            Mise en place d'un environnement de développement local, configuration serveur et déploiement d'applications.
+                            Analyse de trames, configuration réseau et découverte des outils systèmes en BUT R&T.
                         </p>
-                        <a href="{{ path('app_portfolio') }}" class="btn btn-sm btn-outline-dark mt-2">Voir les détails</a>
+                        <a href="{{ path('app_portfolio') }}" class="btn btn-sm btn-outline-dark mt-2 px-3">Voir mon portfolio</a>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
-
-    {# Section Contact #}
-    <section id="contact" class="p-4 p-md-5 rounded-4 shadow-sm text-center bg-white text-black">
-        <h2 class="h3 fw-bold mb-3 text-black">Me contacter</h2>
-        <p class="text-black mb-4">Une question sur mon profil ou un projet à me proposer ?</p>
-        <a href="mailto:ton.email@exemple.frmartin.hoarau.marty@etu.univ-st-etienne.fr" class="btn btn-primary px-4">M'envoyer un e-mail</a>
     </section>
 {% endblock %}

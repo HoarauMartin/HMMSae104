@@ -14,6 +14,29 @@
                 .navbar {
                     background-color: #1A66FF !important;
                 }
+
+                /* Animation appliquée à tous les boutons arrondis du site */
+                .btn {
+                    border-radius: 50rem;
+                    transition: all 0.2s ease-in-out;
+                }
+                .btn:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2) !important;
+                }
+
+                /* Boutons de navigation en bleu plus clair que la barre */
+                .btn-nav-bleu {
+                    background-color: #3B82FF !important;
+                    color: #ffffff !important;
+                    border: none;
+                    padding: 0.45rem 1.2rem;
+                    font-weight: 600;
+                    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+                }
+                .btn-nav-bleu:hover {
+                    background-color: #5996FF !important;
+                }
             </style>
         {% endblock %}
 
@@ -25,23 +48,23 @@
     <body class="d-flex flex-column min-vh-100">
         <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
             <div class="container">
-                <a class="navbar-brand fw-bold text-white" href="{{ path('app_accueil') }}">Martin Hoarau--Marty</a>
+                <a class="navbar-brand fw-bold text-white me-4" href="{{ path('app_accueil') }}">Martin Hoarau--Marty</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarColor01">
-                    <ul class="navbar-nav me-auto">
+                    <ul class="navbar-nav me-auto gap-2 my-2 my-lg-0">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="{{ path('app_accueil') }}">Accueil</a>
+                            <a class="btn btn-nav-bleu" href="{{ path('app_accueil') }}">Accueil</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="{{ path('app_projets') }}">Projets</a>
+                            <a class="btn btn-nav-bleu" href="{{ path('app_projets') }}">Projets</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="{{ path('app_contact') }}">Contact</a>
+                            <a class="btn btn-nav-bleu" href="{{ path('app_contact') }}">Contact</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="{{ path('app_portfolio') }}">Portfolio</a>
+                            <a class="btn btn-nav-bleu" href="{{ path('app_portfolio') }}">Portfolio</a>
                         </li>
                     </ul>
                 </div>

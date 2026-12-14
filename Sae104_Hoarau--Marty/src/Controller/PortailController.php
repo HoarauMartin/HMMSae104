@@ -8,12 +8,6 @@ use Symfony\Component\Routing\Attribute\Route;
 
 final class PortailController extends AbstractController
 {
-    #[Route('/portail', name: 'app_portail_redirect')]
-    public function redirectPortail(): Response
-    {
-        return $this->redirectToRoute('app_accueil');
-    }
-    
     #[Route('/', name: 'app_accueil')]
     public function index(): Response
     {
