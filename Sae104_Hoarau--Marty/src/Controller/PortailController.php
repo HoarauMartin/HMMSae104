@@ -31,4 +31,10 @@ final class PortailController extends AbstractController
     {
         return $this->render('portail/portfolio.html.twig');
     }
+
+    #[Route('/hobbies', name: 'app_hobbies')]
+    public function hobbies(): Response
+    {
+        return $this->render('portail/aboutme.html.twig');
+    }
 }

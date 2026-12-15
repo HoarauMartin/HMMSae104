@@ -1,0 +1,53 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hobbies - Martin Hoarau--Marty{% endblock %}
+
+{% block body %}
+    <div class="p-4 p-md-5 rounded-4 shadow-sm bg-white text-black mb-4">
+        <span class="badge bg-primary rounded-pill mb-2 px-3 py-2">Personal Interests</span>
+        <h1 class="h2 fw-bold mb-2 text-black">My Hobbies</h1>
+        <p class="text-black mb-0">
+            Outside of my studies and tech projects, there are activities I really enjoy in my free time.
+        </p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-3 bg-white text-black">
+                <div class="card-body">
+                    <img src="{{ asset('images/rocketleague.jpg') }}"
+                         alt="Video Games"
+                         class="img-fluid rounded-4 mb-3"
+                         style="max-height: 50%; width: 350px; object-fit: cover;">
+                    <img src="{{ asset('images/minecraft.jpg') }}"
+                         alt="Video Games"
+                         class="img-fluid rounded-4 mb-3"
+                         style="max-height: 50%; width: 350px; object-fit: cover;">
+                    <img src="{{ asset('images/valo.jpg') }}"
+                         alt="Video Games"
+                         class="img-fluid rounded-4 mb-3"
+                         style="max-height: 50%; width: 350px; object-fit: cover;">
+                    <h2 class="h5 card-title fw-bold text-black">Video Games</h2>
+                    <p class="card-text text-black mt-2">
+                        Playing video games is a great way for me to challenge myself, relax, explore different worlds, and mechanics.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-3 bg-white text-black">
+                <div class="card-body">
+                    <img src="{{ asset('images/musique.jpg') }}"
+                         alt="Listening to Music"
+                         class="img-fluid rounded-4 mb-3"
+                         style="max-height: 50%; width: 220px; object-fit: cover;">
+                    <h2 class="h5 card-title fw-bold text-black">Listening to Music</h2>
+                    <p class="card-text text-black mt-2">
+                        Listening to music accompanies me every day, whether I am relaxing, focusing on work, or discovering new artists and genres.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
