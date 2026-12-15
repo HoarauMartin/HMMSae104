@@ -1,0 +1,92 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}CV - Martin Hoarau--Marty{% endblock %}
+
+{% block body %}
+    {# En-tête du CV avec l'intitulé du poste visé #}
+    <div class="p-4 p-md-5 rounded-4 shadow-sm bg-white text-black mb-4">
+        <span class="badge bg-primary rounded-pill mb-2 px-3 py-2">Curriculum Vitae</span>
+        <h1 class="h2 fw-bold mb-1 text-black">Martin Hoarau--Marty</h1>
+        <p class="h5 text-primary fw-semibold mb-3">
+            Recherche d'alternance / stage — Technicien Réseaux &amp; Télécoms / Administrateur Systèmes &amp; Réseaux
+        </p>
+        <p class="text-black mb-0">
+            Étudiant en BUT Réseaux et Télécommunications (BUT1 R&amp;T), motivé par l'administration réseau, les systèmes Linux et le développement web.
+        </p>
+    </div>
+
+    <div class="row g-4">
+        {# Section 1 : Formations #}
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-3 bg-white text-black">
+                <div class="card-body">
+                    <h2 class="h4 card-title fw-bold text-black mb-3">Formations</h2>
+                    <div class="mb-3">
+                        <h3 class="h6 fw-bold text-black mb-1">BUT Réseaux et Télécommunications (BUT1 R&amp;T)</h3>
+                        <p class="text-black mb-1">IUT de Roanne — Université Jean Monnet (2026 - en cours)</p>
+                    </div>
+                    <div>
+                        <h3 class="h6 fw-bold text-black mb-1">Baccalauréat STI2D</h3>
+                        <p class="text-black small mb-0">Lycée Hippolyte carnot Spé SIN.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        {# Section 2 : Expériences Professionnelles #}
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-3 bg-white text-black">
+                <div class="card-body">
+                    <h2 class="h4 card-title fw-bold text-black mb-3">Expériences Professionnelles</h2>
+                    <div class="mb-3">
+                        <h3 class="h6 fw-bold text-black mb-1">Projets académiques &amp; travaux pratiques (SAE / TP)</h3>
+                        <p class="text-black small mb-0">
+                            Configuration d'équipements réseau, gestion de services/daemons sous Linux, création d'un site portfolio sous Symfony/Twig et gestion de versions avec Git.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="h6 fw-bold text-black mb-1">Stage / Expérience personnelle</h3>
+                        <p class="text-black small mb-0">
+                            Stage de 3ème en entrepsise (Airnov France) 
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        {# Section 3 : Compétences #}
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-3 bg-white text-black">
+                <div class="card-body">
+                    <h2 class="h4 card-title fw-bold text-black mb-3">Compétences</h2>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <h3 class="h6 fw-bold text-black">Réseaux &amp; Systèmes</h3>
+                            <ul class="text-black small mb-0 ps-3">
+                                <li>Configuration réseau de base &amp; switchs</li>
+                                <li>Environnement Linux &amp; services système</li>
+                                <li>Analyse de trames</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h3 class="h6 fw-bold text-black">Développement &amp; Outils</h3>
+                            <ul class="text-black small mb-0 ps-3">
+                                <li>PHP / Symfony / Twig</li>
+                                <li>HTML5 / CSS3 / Bootstrap</li>
+                                <li>Git / GitHub &amp; VS Code</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h3 class="h6 fw-bold text-black">Savoir-être &amp; Langues</h3>
+                            <ul class="text-black small mb-0 ps-3">
+                                <li>Travail en équipe &amp; autonomie</li>
+                                <li>Résolution méthodique de problèmes</li>
+                                <li>Français (langue maternelle), Anglais</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

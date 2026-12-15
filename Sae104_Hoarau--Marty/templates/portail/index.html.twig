@@ -1,83 +1,75 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Accueil - Martin Hoarau--Marty{% endblock %}
+{% block title %}Home - Martin Hoarau--Marty{% endblock %}
 
 {% block body %}
-    {# Section de présentation (Hero) #}
+    {# Section principale de présentation (Hero) en anglais #}
     <div class="p-5 mb-5 rounded-4 shadow-sm text-center bg-white text-black">
-        <span class="badge bg-primary rounded-pill mb-3 px-3 py-2">Étudiant en BUT R&T</span>
-        <h1 class="display-4 fw-bold mb-3 text-black">Bonjour, je suis Martin Hoarau--Marty</h1>
-        <p class="lead text-black mx-auto mb-4" style="max-width: 700px;">
-            Bienvenue sur mon portfolio réalisé dans le cadre de la SAE 1.04. Découvrez mon parcours, mes compétences techniques et les projets sur lesquels je travaille.
+        <div class="d-flex justify-content-center gap-2 flex-wrap mb-3">
+            <span class="badge bg-primary rounded-pill px-3 py-2">BUT1 R&amp;T — IUT de Roanne</span>
+            <span class="badge bg-info text-black rounded-pill px-3 py-2">Group TP1</span>
+        </div>
+
+        <h1 class="display-4 fw-bold mb-3 text-black">Hello, I am Martin Hoarau--Marty</h1>
+
+        <p class="lead text-black mx-auto mb-4" style="max-width: 720px;">
+            First-year student in Networks and Telecommunications (BUT R&amp;T) at IUT de Roanne. Welcome to my online portfolio created for SAE 1.04, where you can explore my technical skills, academic projects, resume, and personal interests.
         </p>
+
         <div class="d-flex justify-content-center gap-3 flex-wrap">
-            <a href="{{ path('app_projets') }}" class="btn btn-primary btn-lg px-4">Mes réalisations</a>
-            <a href="{{ path('app_portfolio') }}" class="btn btn-outline-dark btn-lg px-4">Mon portfolio</a>
-            <a href="{{ path('app_contact') }}" class="btn btn-outline-dark btn-lg px-4">Me contacter</a>
+            <a href="{{ path('app_projets') }}" class="btn btn-primary btn-lg px-4">My Projects</a>
+            <a href="{{ path('app_cv') }}" class="btn btn-outline-dark btn-lg px-4">My Resume (CV)</a>
+            <a href="{{ path('app_portfolio') }}" class="btn btn-outline-dark btn-lg px-4">E-Portfolio</a>
         </div>
     </div>
 
-    {# Section Compétences #}
-    <section class="mb-5">
-        <h2 class="h3 fw-bold mb-4 text-black">Mes compétences</h2>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
-                    <div class="card-body">
-                        <h3 class="h5 card-title text-black fw-bold">Développement Web</h3>
-                        <p class="card-text text-black">Création d'interfaces modernes et responsives avec HTML5, CSS3, Bootstrap et le moteur de templates Twig.</p>
-                    </div>
-                </div>
+    {# Container Bootswatch "Pour en savoir plus" (To learn more) vers la page Hobbies #}
+    <div class="container p-4 p-md-5 mb-5 rounded-4 shadow-sm bg-white text-black">
+        <div class="row align-items-center g-4">
+            <div class="col-md-8">
+                <span class="badge bg-primary rounded-pill mb-2 px-3 py-2">Pour en savoir plus / To Learn More</span>
+                <h2 class="h3 fw-bold text-black mb-2">Discover my hobbies &amp; passions</h2>
+                <p class="text-black mb-0">
+                    Want to know more about what I enjoy outside of networking and programming? Visit my dedicated Hobbies page with photos about things i like.
+                </p>
             </div>
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
-                    <div class="card-body">
-                        <h3 class="h5 card-title text-black fw-bold">Back-end & Symfony</h3>
-                        <p class="card-text text-black">Architecture MVC, création de contrôleurs, gestion des routes et dynamisation des pages web en PHP.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
-                    <div class="card-body">
-                        <h3 class="h5 card-title text-black fw-bold">Outils & Méthodes</h3>
-                        <p class="card-text text-black">Versionnement de code avec Git, travail collaboratif et structuration de projets informatiques.</p>
-                    </div>
-                </div>
+            <div class="col-md-4 text-md-end">
+                <a href="{{ path('app_hobbies') }}" class="btn btn-primary btn-lg px-4">Explore My Hobbies</a>
             </div>
         </div>
-    </section>
+    </div>
 
-    {# Section Aperçu des Projets #}
+    {# Aperçu des compétences clés #}
     <section class="mb-5">
-        <h2 class="h3 fw-bold mb-4 text-black">Projets récents</h2>
+        <h2 class="h3 fw-bold mb-4 text-black">Core Skills</h2>
         <div class="row g-4">
-            <div class="col-md-6">
-                <div class="card h-100 border-0 shadow-sm bg-white text-black">
-                    <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-center mb-2">
-                            <h3 class="h5 card-title fw-bold mb-0 text-black">SAE 1.04 — Portfolio Symfony</h3>
-                            <span class="badge bg-info text-black">En cours</span>
-                        </div>
-                        <p class="card-text text-black mt-3">
-                            Conception et développement d'un site web personnel dynamique sous Symfony avec Twig et Bootstrap.
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+                    <div class="card-body">
+                        <h3 class="h5 card-title text-black fw-bold">Networking &amp; Systems</h3>
+                        <p class="card-text text-black">
+                            Local network configuration, switch setup, packet analysis, and Linux system administration fundamentals.
                         </p>
-                        <a href="{{ path('app_projets') }}" class="btn btn-sm btn-primary mt-2 px-3">Voir les projets</a>
                     </div>
                 </div>
             </div>
-
-            <div class="col-md-6">
-                <div class="card h-100 border-0 shadow-sm bg-white text-black">
-                    <div class="card-body p-4">
-                        <div class="d-flex justify-content-between align-items-center mb-2">
-                            <h3 class="h5 card-title fw-bold mb-0 text-black">Projet Réseaux / Système</h3>
-                            <span class="badge bg-light text-black border">Terminé</span>
-                        </div>
-                        <p class="card-text text-black mt-3">
-                            Analyse de trames, configuration réseau et découverte des outils systèmes en BUT R&T.
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+                    <div class="card-body">
+                        <h3 class="h5 card-title text-black fw-bold">Web Development</h3>
+                        <p class="card-text text-black">
+                            Building dynamic, responsive websites using PHP, Symfony, Twig templates, HTML5, CSS3, and Bootstrap.
                         </p>
-                        <a href="{{ path('app_portfolio') }}" class="btn btn-sm btn-outline-dark mt-2 px-3">Voir mon portfolio</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+                    <div class="card-body">
+                        <h3 class="h5 card-title text-black fw-bold">Tools &amp; Teamwork</h3>
+                        <p class="card-text text-black">
+                            Version control with Git and GitHub, collaborative project organization, and methodical troubleshooting.
+                        </p>
                     </div>
                 </div>
             </div>

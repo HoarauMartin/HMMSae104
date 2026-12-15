@@ -3,35 +3,88 @@
 {% block title %}Portfolio - Martin Hoarau--Marty{% endblock %}
 
 {% block body %}
+    {# En-tête de l'E-Portfolio #}
     <div class="p-4 p-md-5 rounded-4 shadow-sm bg-white text-black mb-4">
-        <h1 class="h2 fw-bold mb-3 text-black">Mon Portfolio</h1>
+        <span class="badge bg-primary rounded-pill mb-2 px-3 py-2">E-Portfolio de compétences — BUT1 R&amp;T</span>
+        <h1 class="h2 fw-bold mb-2 text-black">Mon Portfolio de formation</h1>
         <p class="text-black mb-0">
-            Présentation de mon parcours en BUT Réseaux & Télécoms, de mes compétences et de mes travaux.
+            Présentation de mes apprentissages critiques, de mes preuves de réalisation et de mon analyse réflexive tout au long de ma première année en BUT Réseaux et Télécommunications à l'IUT de Roanne.
         </p>
     </div>
 
     <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+        {# Bloc 1 : Réseaux & Télécommunications #}
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-3 bg-white text-black">
                 <div class="card-body">
-                    <h2 class="h5 card-title fw-bold text-black">Développement Web</h2>
-                    <p class="card-text text-black">HTML5, CSS3, Bootstrap, Twig et bases de PHP / Symfony.</p>
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                        <h2 class="h4 card-title fw-bold text-black mb-0">
+                            Compétence RT1 — Administrer les réseaux et l'Internet
+                        </h2>
+                        <span class="badge bg-info text-black rounded-pill px-3 py-2">Niveau en cours d'acquisition</span>
+                    </div>
+
+                    <p class="text-black mb-3">
+                        <strong>Apprentissages critiques visés :</strong> Configurer les fonctions de base d'un réseau local (AC11.03), comprendre l'architecture et le codage de l'information (AC11.02), et identifier les dysfonctionnements réseau (AC11.05).
+                    </p>
+
+                    <div class="p-3 rounded-3 bg-light text-black mb-3">
+                        <h3 class="h6 fw-bold text-black mb-1">Preuves</h3>
+                        <p class="small text-black mb-0">
+                            Travaux pratiques sur les switchs et les interfaces réseau, observation de trames et comptes rendus / preuves consignés dans mon portfolio de suivi de formation.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="h6 fw-bold text-black mb-1">Analyse réflexive</h3>
+                        <p class="small text-black mb-0">
+                            Lors des premiers TP, j'ai dû être attentif à la logique d'adressage, à l'état des interfaces et aux différences entre protocoles d'administration (comme SSH et Telnet). Pour progresser, je souhaite m'entraîner davantage à diagnostiquer seul des pannes sur des topologies plus complexes.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="col-md-4">
-            <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+
+        {# Bloc 2 : Systèmes & Développement Web (SAE 1.04) #}
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-3 bg-white text-black">
                 <div class="card-body">
-                    <h2 class="h5 card-title fw-bold text-black">Réseaux & Télécoms</h2>
-                    <p class="card-text text-black">Notions réseaux, systèmes, analyse de trames et outils techniques.</p>
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                        <h2 class="h4 card-title fw-bold text-black mb-0">
+                            Systèmes, Linux &amp; Développement Web (SAE 1.04)
+                        </h2>
+                        <span class="badge bg-primary rounded-pill px-3 py-2">Projet actif</span>
+                    </div>
+
+                    <p class="text-black mb-3">
+                        <strong>Apprentissages critiques visés :</strong> Maîtriser les principes fondamentaux des systèmes d'exploitation et services/daemons (AC11.04), et concevoir une application web structurée avec Symfony, Twig et Bootstrap.
+                    </p>
+
+                    <div class="p-3 rounded-3 bg-light text-black mb-3">
+                        <h3 class="h6 fw-bold text-black mb-1">Preuves</h3>
+                        <p class="small text-black mb-0">
+                            Dépôt Git du projet <code>Sae104_Hoarau--Marty</code>, contrôleur <code>PortailController</code>, templates Twig (<code>base.html.twig</code>, <code>index.html.twig</code>, <code>cv.html.twig</code>, <code>projets.html.twig</code>, <code>portfolio.html.twig</code>, <code>hobbies.html.twig</code>, <code>contact.html.twig</code>) et résolutions d'environnement (PHP, OpenSSL, Composer).
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="h6 fw-bold text-black mb-1">Analyse réflexive</h3>
+                        <p class="small text-black mb-0">
+                            La mise en place de l'environnement local (absence de <code>php.ini</code>, activation d'OpenSSL pour Composer, gestion des routes et du cache) m'a montré l'importance de lire les messages d'erreur plutôt que de modifier le code au hasard. J'ai aussi pris soin de soigner l'identité visuelle et l'organisation des fichiers pour pouvoir faire évoluer le site facilement. Mon prochain objectif est de consolider mon workflow Git et d'ajouter des preuves encore plus détaillées issues de mes TP.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="col-md-4">
-            <div class="card h-100 border-0 shadow-sm p-3 bg-white text-black">
+
+        {# Bloc 3 : Méthode de progression & bilan global #}
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-3 bg-white text-black">
                 <div class="card-body">
-                    <h2 class="h5 card-title fw-bold text-black">Outils & Programmation</h2>
-                    <p class="card-text text-black">VS Code, Git, terminal et bases de programmation.</p>
+                    <h2 class="h4 card-title fw-bold text-black mb-2">Bilan &amp; plan d'action</h2>
+                    <p class="text-black small mb-0">
+                        Plutôt que de lister uniquement ce que j'ai fait, je cherche à relier chaque activité à ce que je sais faire en autonomie et à ce que je dois encore approfondir. À l'oral, je m'appuierai sur ces preuves concrètes et sur mon dépôt Git pour montrer ma progression et ma capacité à faire évoluer mon site en direct.
+                    </p>
                 </div>
             </div>
         </div>
