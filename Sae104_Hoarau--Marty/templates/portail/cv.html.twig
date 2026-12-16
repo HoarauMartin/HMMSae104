@@ -3,89 +3,121 @@
 {% block title %}CV - Martin Hoarau--Marty{% endblock %}
 
 {% block body %}
-    {# En-tête du CV avec l'intitulé du poste visé #}
+    {# Feuille de CV principale #}
     <div class="p-4 p-md-5 rounded-4 shadow-sm bg-white text-black mb-4">
-        <span class="badge bg-primary rounded-pill mb-2 px-3 py-2">Curriculum Vitae</span>
-        <h1 class="h2 fw-bold mb-1 text-black">Martin Hoarau--Marty</h1>
-        <p class="h5 text-primary fw-semibold mb-3">
-            Recherche d'alternance / stage — Technicien Réseaux &amp; Télécoms / Administrateur Systèmes &amp; Réseaux
-        </p>
-        <p class="text-black mb-0">
-            Étudiant en BUT Réseaux et Télécommunications (BUT1 R&amp;T), motivé par l'administration réseau, les systèmes Linux et le développement web.
-        </p>
-    </div>
-
-    <div class="row g-4">
-        {# Section 1 : Formations #}
-        <div class="col-12">
-            <div class="card border-0 shadow-sm p-3 bg-white text-black">
-                <div class="card-body">
-                    <h2 class="h4 card-title fw-bold text-black mb-3">Formations</h2>
-                    <div class="mb-3">
-                        <h3 class="h6 fw-bold text-black mb-1">BUT Réseaux et Télécommunications (BUT1 R&amp;T)</h3>
-                        <p class="text-black mb-1">IUT de Roanne — Université Jean Monnet (2026 - en cours)</p>
-                    </div>
-                    <div>
-                        <h3 class="h6 fw-bold text-black mb-1">Baccalauréat STI2D</h3>
-                        <p class="text-black small mb-0">Lycée Hippolyte carnot Spé SIN.</p>
-                    </div>
-                </div>
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 border-bottom pb-4 mb-4">
+            <div>
+                <span class="badge bg-primary rounded-pill mb-2 px-3 py-2">Curriculum Vitae — BUT1 R&amp;T</span>
+                <h1 class="h2 fw-bold mb-1 text-black">Martin Hoarau--Marty</h1>
+                <p class="h5 text-primary fw-semibold mb-2">
+                    Candidat Alternance / Stage — Technicien Réseaux &amp; Télécoms / Administrateur Systèmes &amp; Réseaux
+                </p>
+                <p class="text-black mb-0" style="max-width: 720px;">
+                    Étudiant en première année de BUT Réseaux et Télécommunications à l'IUT de Roanne, motivé par l'administration des réseaux locaux, les systèmes Linux et le développement web avec Symfony.
+                </p>
+            </div>
+            <div class="text-md-end">
+                <a href="{{ path('app_cv_telecharger') }}" class="btn btn-primary btn-lg px-4">
+                    Télécharger le CV
+                </a>
             </div>
         </div>
 
-        {# Section 2 : Expériences Professionnelles #}
-        <div class="col-12">
-            <div class="card border-0 shadow-sm p-3 bg-white text-black">
-                <div class="card-body">
-                    <h2 class="h4 card-title fw-bold text-black mb-3">Expériences Professionnelles</h2>
+        <div class="row g-4">
+            {# Colonne latérale #}
+            <div class="col-lg-4">
+                <div class="p-3 rounded-3 bg-light text-black mb-4">
+                    <h2 class="h5 fw-bold text-black border-bottom pb-2 mb-3">Compétences</h2>
+
                     <div class="mb-3">
-                        <h3 class="h6 fw-bold text-black mb-1">Projets académiques &amp; travaux pratiques (SAE / TP)</h3>
-                        <p class="text-black small mb-0">
-                            Configuration d'équipements réseau, gestion de services/daemons sous Linux, création d'un site portfolio sous Symfony/Twig et gestion de versions avec Git.
-                        </p>
+                        <h3 class="h6 fw-bold text-black mb-1">Réseaux &amp; Télécoms</h3>
+                        <ul class="small text-black mb-0 ps-3">
+                            <li>Configuration réseau local &amp; switchs</li>
+                            <li>Analyse de trames &amp; diagnostic</li>
+                            <li>Principes d'adressage &amp; protocoles</li>
+                        </ul>
                     </div>
+
+                    <div class="mb-3">
+                        <h3 class="h6 fw-bold text-black mb-1">Systèmes &amp; Web</h3>
+                        <ul class="small text-black mb-0 ps-3">
+                            <li>Administration Linux &amp; services/daemons</li>
+                            <li>PHP / Symfony / Twig</li>
+                            <li>HTML5 / CSS3 / Bootstrap</li>
+                        </ul>
+                    </div>
+
                     <div>
-                        <h3 class="h6 fw-bold text-black mb-1">Stage / Expérience personnelle</h3>
-                        <p class="text-black small mb-0">
-                            Stage de 3ème en entrepsise (Airnov France) 
-                        </p>
+                        <h3 class="h6 fw-bold text-black mb-1">Outils &amp; Méthodes</h3>
+                        <ul class="small text-black mb-0 ps-3">
+                            <li>Git &amp; GitHub, VS Code, Wamp64</li>
+                            <li>Résolution méthodique d'incidents</li>
+                            <li>Travail en équipe &amp; autonomie</li>
+                        </ul>
                     </div>
+                </div>
+
+                <div class="p-3 rounded-3 bg-light text-black">
+                    <h2 class="h5 fw-bold text-black border-bottom pb-2 mb-3">Coordonnées &amp; Langues</h2>
+                    <p class="small text-black mb-1"><strong>Lieu :</strong> Roanne (IUT de Roanne)</p>
+                    <p class="small text-black mb-1"><strong>E-mail :</strong> martin.hoarau-marty@exemple.fr</p>
+                    <p class="small text-black mb-1"><strong>Français :</strong> Langue maternelle</p>
+                    <p class="small text-black mb-0"><strong>Anglais :</strong> Niveau intermédiaire</p>
                 </div>
             </div>
-        </div>
 
-        {# Section 3 : Compétences #}
-        <div class="col-12">
-            <div class="card border-0 shadow-sm p-3 bg-white text-black">
-                <div class="card-body">
-                    <h2 class="h4 card-title fw-bold text-black mb-3">Compétences</h2>
-                    <div class="row g-3">
-                        <div class="col-md-4">
-                            <h3 class="h6 fw-bold text-black">Réseaux &amp; Systèmes</h3>
-                            <ul class="text-black small mb-0 ps-3">
-                                <li>Configuration réseau de base &amp; switchs</li>
-                                <li>Environnement Linux &amp; services système</li>
-                                <li>Analyse de trames</li>
-                            </ul>
+            {# Colonne principale : Formations & Expériences Professionnelles #}
+            <div class="col-lg-8">
+                <section class="mb-4">
+                    <h2 class="h4 fw-bold text-black border-bottom pb-2 mb-3">Formations</h2>
+
+                    <div class="mb-3 ps-3 border-start border-3 border-primary">
+                        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2">
+                            <h3 class="h6 fw-bold text-black mb-0">BUT Réseaux et Télécommunications (BUT1 R&amp;T)</h3>
+                            <span class="badge bg-light text-black border">2026 – En cours</span>
                         </div>
-                        <div class="col-md-4">
-                            <h3 class="h6 fw-bold text-black">Développement &amp; Outils</h3>
-                            <ul class="text-black small mb-0 ps-3">
-                                <li>PHP / Symfony / Twig</li>
-                                <li>HTML5 / CSS3 / Bootstrap</li>
-                                <li>Git / GitHub &amp; VS Code</li>
-                            </ul>
-                        </div>
-                        <div class="col-md-4">
-                            <h3 class="h6 fw-bold text-black">Savoir-être &amp; Langues</h3>
-                            <ul class="text-black small mb-0 ps-3">
-                                <li>Travail en équipe &amp; autonomie</li>
-                                <li>Résolution méthodique de problèmes</li>
-                                <li>Français (langue maternelle), Anglais</li>
-                            </ul>
-                        </div>
+                        <p class="small fw-semibold text-primary mb-1">IUT de Roanne — Université Jean Monnet</p>
+                        <p class="small text-black mb-0">
+                            Réseaux locaux, systèmes d'exploitation, télécommunications et développement d'applications web (SAE 1.04).
+                        </p>
                     </div>
-                </div>
+
+                    <div class="ps-3 border-start border-3 border-secondary">
+                        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2">
+                            <h3 class="h6 fw-bold text-black mb-0">Baccalauréat (à personnaliser)</h3>
+                            <span class="badge bg-light text-black border">Année d'obtention</span>
+                        </div>
+                        <p class="small text-black mb-0">
+                            Lycée — Spécialités / filière et mentions éventuelles.
+                        </p>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="h4 fw-bold text-black border-bottom pb-2 mb-3">Expériences Professionnelles</h2>
+
+                    <div class="mb-3 ps-3 border-start border-3 border-primary">
+                        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2">
+                            <h3 class="h6 fw-bold text-black mb-0">Projets &amp; Travaux Pratiques — Réseaux, Linux &amp; Symfony</h3>
+                            <span class="badge bg-light text-black border">2026</span>
+                        </div>
+                        <p class="small fw-semibold text-primary mb-1">IUT de Roanne — SAE 1.04 &amp; TP</p>
+                        <ul class="small text-black mb-0 ps-3">
+                            <li>Développement d'un site portfolio multi-pages sous Symfony, Twig et Bootstrap avec gestion des routes et du versioning Git.</li>
+                            <li>Configuration d'interfaces sur switchs, suivi de services Linux et résolution de problèmes d'environnement PHP/OpenSSL.</li>
+                        </ul>
+                    </div>
+
+                    <div class="ps-3 border-start border-3 border-secondary">
+                        <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-2">
+                            <h3 class="h6 fw-bold text-black mb-0">Expérience professionnelle / Job étudiant (à compléter)</h3>
+                            <span class="badge bg-light text-black border">Période</span>
+                        </div>
+                        <p class="small text-black mb-0">
+                            Ajoute ici tes stages, jobs d'été ou missions ponctuelles en mettant en avant l'accueil, la rigueur et le travail en équipe.
+                        </p>
+                    </div>
+                </section>
             </div>
         </div>
     </div>
